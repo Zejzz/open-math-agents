@@ -29691,6 +29691,15 @@
   }
  },
  "flagged": {
+  "PierceBirkhoff.pierce_birkhoff_conjecture_dim_two.R1.H1": {
+   "date": "2026-11-29",
+   "pr": 14131,
+   "evidence": [
+    "https://github.com/lefttosolve2/open-math-agents/pull/14131",
+    "https://github.com/Zejzz/open-math-agents/blob/41f6968224a72048f96b69bcdec2e65d350de4af/proofs/PierceBirkhoff.pierce_birkhoff_conjecture_dim_two.R1.H1.lean"
+   ],
+   "reason": "Reduction #14131 introduces a false hypothesis H1: take S = {(t,0)}, T = {(t,t^2)}, p = 0 and q = X_0; its closedness, semialgebraicity and overlap-order assumptions hold, but no separating polynomial exists. At the origin the two inequalities force value zero, and Fermat's theorem forces derivatives 0 and 1 along two curves with the same tangent, a contradiction. The linked Lean certificate proves the exact negation of H1 with only propext, Classical.choice and Quot.sound; the automated checker currently does not support step disproofs, so this is a proposed review flag requiring independent maintainer review, not an accepted proof submission. This flag concerns only R1.H1 and the resulting dead end in reduction R1, and does not refute the original Pierce–Birkhoff theorem."
+  },
   "RudinsConjecture.rudins_conjecture_unique": {
    "date": "2026-11-27",
    "pr": 1906,
