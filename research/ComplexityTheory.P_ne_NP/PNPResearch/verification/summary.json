@@ -1,0 +1,167 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "proves_p_versus_np": false,
+  "results": [
+    {
+      "file": "GeneralComposition.lean",
+      "sha256": "228a11e6335223e2617025cc7340dbea0b9a623bc9707a46998e56ffc41ffc9e",
+      "exit_code": 0,
+      "axiom_audits": [
+        {
+          "theorem": "Turing.TM2ComputableInPolyTime.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "unexpected_axioms": [],
+      "source_unchanged_during_check": true,
+      "elapsed_seconds": 3.828,
+      "passed": true
+    },
+    {
+      "file": "SubsetSumCertificates.lean",
+      "sha256": "db71c9cc5c24c034415d41eedf0fcdbfa48d05167d32e33e0df656026bc6dc07",
+      "exit_code": 0,
+      "axiom_audits": [
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.decoded_subsetSum_length_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.sublist_iff_mask",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.subsetSum_iff_mask",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.decoded_subsetSum_iff_bounded_mask",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.nat_size_add_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.selectMask_sum_size_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.selectMask_sum_encoding_length_le",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "PNPResearch.SubsetSumCertificates.subsetSum_iff_exists_bounded_certificate",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "unexpected_axioms": [],
+      "source_unchanged_during_check": true,
+      "elapsed_seconds": 2.438,
+      "passed": true
+    },
+    {
+      "file": "BooleanArithmeticBarrier.lean",
+      "sha256": "b06b62eb3dddbc8b060448466799ace51daf6f4a46c0745bead621d756c43f99",
+      "exit_code": 0,
+      "axiom_audits": [
+        {
+          "theorem": "BooleanArithmeticBarrier.fixedWeight_coefficient",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.fixedWeight_lower_coefficients",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.scaledExtension_eval_bool",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.permutationIndicator_coefficient_permanent",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.mem_permutationFamily_iff",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.permutationIndicator_eval_bool",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "BooleanArithmeticBarrier.symbolic_permanent_coefficient",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "unexpected_axioms": [],
+      "source_unchanged_during_check": true,
+      "elapsed_seconds": 4.661,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

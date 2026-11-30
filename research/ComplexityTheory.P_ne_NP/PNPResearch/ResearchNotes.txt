@@ -1,0 +1,53 @@
+RESEARCH NOTES FOR ComplexityTheory.P_ne_NP
+Prepared 29 November 2026; not posted to the project.
+
+Exact target: theorem ComplexityTheory.P_ne_NP : P != NP.
+No proof or refutation of that target was obtained.
+
+Existing results recovered and checked:
+The older P-versus-NP task notes list stack growth and Boolean machine
+composition as missing. Those are already in
+proofs/ComplexityTheory.P_eq_BPP.R1.H2.lean, source blob
+ac435d40b4b9ee21e5c8118dbcd9775988276b32, credited to
+@stochastic-parrot-ftw with execution helpers by @hadijannat.
+output_length_le, tm2_comp and isPolyTime_comp were rechecked with Lean 4.33.1;
+their dependencies contain only propext, Classical.choice and Quot.sound.
+Do not duplicate that work or treat target-file P_subset_coNP as an independent
+proved fact: its target-file dependencies include unfinished theorems.
+
+Completed local supporting work:
+1. GeneralComposition.lean generalizes the existing Boolean construction to
+   Mathlib's exact TM2ComputableInPolyTime.comp signature. The intermediate
+   alphabet may be empty; finiteness is obtained from the second machine.
+2. SubsetSumCertificates.lean defines the proposed raw language and mask
+   verifier. subsetSum_iff_exists_bounded_certificate proves their equivalence
+   with a witness length bounded by raw input length, including malformed and
+   noncanonical inputs. Repeated integer values are distinct selectable
+   positions. It also supplies canonical accumulator-size bounds.
+3. BooleanArithmeticBarrier.lean proves the exact Boolean membership identity
+   for the permutation-matrix interpolation polynomial and its degree-n
+   coefficient identity with Mathlib's permanent, including formal independent
+   matrix variables.
+
+Precise remaining SUBSET-SUM obligation:
+ComplexityTheory.IsPolyTime PNPResearch.SubsetSumCertificates.verifyMask.
+Neither NP membership for this implementation nor a lower bound is established.
+
+Decoder caution:
+The natural-number decoder need not preserve raw payload length. For example,
+the raw payload [false] decodes to 2. The witness-count bound uses delimiters
+and remains valid. The accumulator result in this bundle compares canonical
+encodings and is not an arbitrary raw-payload length bound.
+
+Algebraic-route conclusion:
+Checking that a Boolean matrix is a permutation matrix is an elementary
+row/column test. Its interpolation polynomial nevertheless contains the
+permanent as the coefficient of degree n after scaling all variables by t.
+This exposes the unjustified step in a generic fast-Boolean-computation to
+small-exact-multilinear-arithmetic-circuit argument. The Lean file proves the
+algebraic identities and predicate characterization. Circuit size, the cost of
+homogeneous extraction, P-membership, and published permanent lower bounds
+are not formalized in this bundle. This is an obstruction to that shortcut,
+not a separation theorem.
+
+No target proof, reduction PR, upstream merge, or project points are claimed.
