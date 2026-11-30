@@ -1,0 +1,3 @@
+'PNPResearch.RawBlocksParser.totalUndelimitBlocks_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawBlocksParser.fold_encode_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawBlocksParser.isPolyTime_totalUndelimitBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]

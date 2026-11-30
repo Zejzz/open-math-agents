@@ -1,0 +1,6 @@
+'PNPResearch.RawNatDecoder.isPolyTime_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawNatDecoder.decodeFold_reverse' depends on axioms: [propext, Quot.sound]
+'PNPResearch.RawNatDecoder.decodeFold_encoding_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawNatDecoder.isPolyTime_decodeStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawNatDecoder.isPolyTime_decodeFold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawNatDecoder.isPolyTime_decodeNat' depends on axioms: [propext, Classical.choice, Quot.sound]

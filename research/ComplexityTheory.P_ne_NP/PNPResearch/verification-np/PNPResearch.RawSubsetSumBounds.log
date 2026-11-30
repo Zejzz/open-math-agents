@@ -1,0 +1,17 @@
+'PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumBounds.undelimitBlocksAux_budget' depends on axioms: [propext, Quot.sound]
+'PNPResearch.RawSubsetSumBounds.bitDecode_natList_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumBounds.decoded_subsetSum_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_size_add_target_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PNPResearch.RawSubsetSumBounds.bitDecode_natList_encode_length_le_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PNPResearch.RawSubsetSumBounds.decoded_subsetSum_encode_length_lt_twice' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

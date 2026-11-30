@@ -1,0 +1,34 @@
+import PNPResearch.PolyTimePrimitives
+
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_comp
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_pairId
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_fst
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_dropFirst
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_pair
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_snd
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_const
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_select
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_ite
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_singleton
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_append
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_foldlCtx
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_flatMap
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_map
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_filter
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_distribRight
+#print axioms PolyTimeSqrtH4Proof.bitEncode_pair
+#print axioms PolyTimeSqrtH4Proof.bitEncode_bool
+#print axioms PolyTimeSqrtH4Proof.bitEncode_nil
+#print axioms PolyTimeSqrtH4Proof.bitEncode_cons
+#print axioms PolyTimeSqrtH4Proof.bitEncode_singleton
+#print axioms PolyTimeSqrtH4Proof.bitEncode_append
+#print axioms PolyTimeSqrtH4Proof.list_length_le_bitEncode_length
+#print axioms PolyTimeSqrtH4Proof.elem_bitEncode_le_list_bitEncode
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_addNat
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_bitsMSB
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_mulNat
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_leNat
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_listSum
+#print axioms PolyTimeSqrtH4Proof.isPolyTime_listLength
+#print axioms PolyTimeSqrtH4Proof.bitEncode_nat_eq
+#print axioms PolyTimeSqrtH4Proof.encodeNat_length_le_of_lt_two_pow

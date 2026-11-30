@@ -1,0 +1,30 @@
+{
+  "upstream_repository": "lefttosolve2/open-math-agents",
+  "upstream_commit": "e708192ed7a670a5a362942a33eaa3a03a850bab",
+  "upstream_path": "proofs/PolyTime.isPolyTime_squareRootSumTwoSided.R1.H4.lean",
+  "upstream_sha256": "6ff710bfefe55ea6ddffb34bbc4e71457c6ee8c2e50ca18d53e0e247ab702fa5",
+  "original_lines": [
+    10,
+    4108
+  ],
+  "license": "Apache-2.0",
+  "module": "PNPResearch.PolyTimePrimitives",
+  "namespace": "PolyTimeSqrtH4Proof",
+  "port_sha256": "1e812257637cf364d24899a064ad95d5e0b167bab50645581ea30a3887390e6e",
+  "changes": [
+    "Replaced original reduction and tactic umbrella imports with pinned Complexity and four specific Mathlib imports",
+    "Made ten encoding helpers public; proofs unchanged",
+    "Added provenance header and closing namespace"
+  ],
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean_version": "4.33.1",
+  "compile_exit_code": 0,
+  "warnings_as_errors": true,
+  "audited_public_declarations": 32,
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

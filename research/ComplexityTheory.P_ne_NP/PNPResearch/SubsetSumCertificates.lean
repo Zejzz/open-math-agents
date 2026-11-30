@@ -1,7 +1,7 @@
 import FormalConjecturesForMathlib.Computability.BitstringEncoding
 import Mathlib.Data.List.Sublists
 import Mathlib.Data.Nat.Size
-import Mathlib.Tactic
+import Lean.Elab.Tactic.Omega
 
 /-!
 # Certificates for binary SUBSET-SUM

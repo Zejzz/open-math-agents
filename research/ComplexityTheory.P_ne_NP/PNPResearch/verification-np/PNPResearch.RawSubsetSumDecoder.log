@@ -1,0 +1,6 @@
+'PNPResearch.RawSubsetSumDecoder.decodeNatList_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeNatList' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumDecoder.decodeSubsetInput_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeSubsetInput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

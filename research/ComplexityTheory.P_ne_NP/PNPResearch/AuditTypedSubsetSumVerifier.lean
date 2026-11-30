@@ -1,0 +1,11 @@
+import PNPResearch.TypedSubsetSumVerifier
+
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskUncons
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_scanStep
+#print axioms PNPResearch.TypedSubsetSumVerifier.scan_fold
+#print axioms PNPResearch.TypedSubsetSumVerifier.bitEncode_drop_length_le
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskedSum
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_natEq
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedVerifier
+#print axioms PNPResearch.TypedSubsetSumVerifier.verifyMask_of_decoded
+#print axioms PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedCore

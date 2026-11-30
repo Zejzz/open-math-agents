@@ -1,0 +1,824 @@
+{
+  "all_sources_unchanged": true,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "audited_declarations": 80,
+  "bundle_modules_checked": 12,
+  "cached_dependencies": [
+    {
+      "commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "has_lean_cache": true,
+      "package": "mathlib"
+    },
+    {
+      "commit": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "has_lean_cache": true,
+      "package": "plausible"
+    },
+    {
+      "commit": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "has_lean_cache": true,
+      "package": "LeanSearchClient"
+    },
+    {
+      "commit": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "has_lean_cache": true,
+      "package": "importGraph"
+    },
+    {
+      "commit": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "has_lean_cache": true,
+      "package": "proofwidgets"
+    },
+    {
+      "commit": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "has_lean_cache": true,
+      "package": "aesop"
+    },
+    {
+      "commit": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "has_lean_cache": true,
+      "package": "Qq"
+    },
+    {
+      "commit": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "has_lean_cache": true,
+      "package": "batteries"
+    },
+    {
+      "commit": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "has_lean_cache": false,
+      "package": "Cli"
+    }
+  ],
+  "checks": [
+    {
+      "audits": {},
+      "duration_seconds": 3.149,
+      "exit_code": 0,
+      "expected_audits": [],
+      "log": "verification-np/FormalConjecturesForMathlib.Computability.BitstringEncoding.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "FormalConjecturesForMathlib.Computability.BitstringEncoding",
+      "olean_sha256": "30938f88d5e453284047c98147fbbcbf8e7c0848ebd539a4c9bf57a79e9da96c",
+      "source": "<formal-conjectures>/FormalConjecturesForMathlib/Computability/BitstringEncoding.lean",
+      "source_sha256": "2f9fb7cb92e9b7a0fd4f16cec9f7b911d08ae28c155440b980546d10a13b8764",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {},
+      "duration_seconds": 2.167,
+      "exit_code": 0,
+      "expected_audits": [],
+      "log": "verification-np/FormalConjecturesForMathlib.Computability.Complexity.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "FormalConjecturesForMathlib.Computability.Complexity",
+      "olean_sha256": "3c28252f7eeb45e7b78ed02dfada79f4f7eda94a704ffff779c4379bae98b1e4",
+      "source": "<formal-conjectures>/FormalConjecturesForMathlib/Computability/Complexity.lean",
+      "source_sha256": "aca88dff2908a54d4995ce5a7e65066fca64fb291d834b349c630903ae325bd5",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.SubsetSumCertificates.decoded_subsetSum_iff_bounded_mask": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.decoded_subsetSum_length_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.nat_size_add_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.selectMask_sum_encoding_length_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.selectMask_sum_size_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.sublist_iff_mask": [
+          "propext"
+        ],
+        "PNPResearch.SubsetSumCertificates.subsetSum_iff_exists_bounded_certificate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumCertificates.subsetSum_iff_mask": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 3.309,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.SubsetSumCertificates.decoded_subsetSum_length_le",
+        "PNPResearch.SubsetSumCertificates.sublist_iff_mask",
+        "PNPResearch.SubsetSumCertificates.subsetSum_iff_mask",
+        "PNPResearch.SubsetSumCertificates.decoded_subsetSum_iff_bounded_mask",
+        "PNPResearch.SubsetSumCertificates.nat_size_add_le",
+        "PNPResearch.SubsetSumCertificates.selectMask_sum_size_le",
+        "PNPResearch.SubsetSumCertificates.selectMask_sum_encoding_length_le",
+        "PNPResearch.SubsetSumCertificates.subsetSum_iff_exists_bounded_certificate"
+      ],
+      "log": "verification-np/PNPResearch.SubsetSumCertificates.log",
+      "log_sha256": "d48652f779c3f8f8eee7e7a08a871abf347c835e8aa35d9b6503d0d8498d01df",
+      "module": "PNPResearch.SubsetSumCertificates",
+      "olean_sha256": "81c4fc0cdc9bfa0be10bba82be82b3a0b63f25736ef9b50a908a80a42bbba412",
+      "source": "SubsetSumCertificates.lean",
+      "source_sha256": "85509857457be034a6289f1179a4bd57c79d424fe03532603ca5999614f1465e",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {},
+      "duration_seconds": 37.098,
+      "exit_code": 0,
+      "expected_audits": [],
+      "log": "verification-np/PNPResearch.PolyTimePrimitives.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "PNPResearch.PolyTimePrimitives",
+      "olean_sha256": "d782867f0f66e2e1916208d7a78fb4de080cbbbeda102d391f95fa25e6f7573d",
+      "source": "PolyTimePrimitives.lean",
+      "source_sha256": "1e812257637cf364d24899a064ad95d5e0b167bab50645581ea30a3887390e6e",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawSubsetSumBounds.bitDecode_natList_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.bitDecode_natList_encode_length_le_twice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le_twice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_size_add_target_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.decoded_subsetSum_budget": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.decoded_subsetSum_encode_length_lt_twice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumBounds.undelimitBlocksAux_budget": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 7.09,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le",
+        "PNPResearch.RawSubsetSumBounds.bitDecode_nat_size_le_twice",
+        "PNPResearch.RawSubsetSumBounds.undelimitBlocksAux_budget",
+        "PNPResearch.RawSubsetSumBounds.bitDecode_natList_budget",
+        "PNPResearch.RawSubsetSumBounds.decoded_subsetSum_budget",
+        "PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_budget",
+        "PNPResearch.RawSubsetSumBounds.decoded_selectMask_sum_size_add_target_le",
+        "PNPResearch.RawSubsetSumBounds.bitDecode_natList_encode_length_le_twice",
+        "PNPResearch.RawSubsetSumBounds.decoded_subsetSum_encode_length_lt_twice"
+      ],
+      "log": "verification-np/PNPResearch.RawSubsetSumBounds.log",
+      "log_sha256": "08dd977ca96d422b98242b1b7876ccc498ca6e37f93304a47f3d454a0291231a",
+      "module": "PNPResearch.RawSubsetSumBounds",
+      "olean_sha256": "97dcebe9fd1fe8aee6f4bc0bde5e6ad2329543b0a6965f9b3b2bbfd084635215",
+      "source": "RawSubsetSumBounds.lean",
+      "source_sha256": "175f1c591ebd5c2eb25fa423e8c95bd8ef7baf135f4bd70e760fdf6f097092ab",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawNatDecoder.decodeFold_encoding_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawNatDecoder.decodeFold_reverse": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeFold": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeNat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawNatDecoder.isPolyTime_reverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 6.457,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawNatDecoder.isPolyTime_reverse",
+        "PNPResearch.RawNatDecoder.decodeFold_reverse",
+        "PNPResearch.RawNatDecoder.decodeFold_encoding_bound",
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeStep",
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeFold",
+        "PNPResearch.RawNatDecoder.isPolyTime_decodeNat"
+      ],
+      "log": "verification-np/PNPResearch.RawNatDecoder.log",
+      "log_sha256": "cd54fc36b30e210a67ffa94b10d79e2ba6f7e4791de1d8f780139a30cae81bee",
+      "module": "PNPResearch.RawNatDecoder",
+      "olean_sha256": "042762f3f5c7bc518934b88baf58f713a2ad696e3a72416e071fe7d2fa56f4c8",
+      "source": "RawNatDecoder.lean",
+      "source_sha256": "685366f9d9eab844dc6077976f873b6d76442ae2180cae14bf190559724be607",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawDelimiterParser.fold_encode_length": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawDelimiterParser.totalUndelimit_spec": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 4.532,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawDelimiterParser.totalUndelimit_spec",
+        "PNPResearch.RawDelimiterParser.fold_encode_length"
+      ],
+      "log": "verification-np/PNPResearch.RawDelimiterSemantics.log",
+      "log_sha256": "53fa5089fcad1dcccd5d99570f00140079f4955d6f3a6b7535461bc712c77500",
+      "module": "PNPResearch.RawDelimiterSemantics",
+      "olean_sha256": "f9235a6b855e5355f985a9997027cffedbdd8d1b6b0b60e0fadac5c2485cb337",
+      "source": "RawDelimiterSemantics.lean",
+      "source_sha256": "b41365cdda4a5e0903ea719cecdef6596ca94f0090be73b41b4e6ad5c87b2698",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawDelimiterParser.isPolyTime_run": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawDelimiterParser.isPolyTime_step": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawDelimiterParser.isPolyTime_totalUndelimit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawDelimiterParser.isPolyTime_undelimit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 5.142,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawDelimiterParser.isPolyTime_step",
+        "PNPResearch.RawDelimiterParser.isPolyTime_run",
+        "PNPResearch.RawDelimiterParser.isPolyTime_totalUndelimit",
+        "PNPResearch.RawDelimiterParser.isPolyTime_undelimit"
+      ],
+      "log": "verification-np/PNPResearch.RawDelimiterParser.log",
+      "log_sha256": "06aefb75cb87213762ede172b8a4633e7d59bb3e3a86ad4c143241762c70c812",
+      "module": "PNPResearch.RawDelimiterParser",
+      "olean_sha256": "9f6f69499ce2075a635b055408128a69e3c57c2ac18bcbf9b333d6aeaec1c2fa",
+      "source": "RawDelimiterParser.lean",
+      "source_sha256": "3072477de2b0a466dc54e3b590df72e75e176bfd785d659b72db31b6732a5a52",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawBlocksParser.fold_encode_length": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawBlocksParser.isPolyTime_totalUndelimitBlocks": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawBlocksParser.totalUndelimitBlocks_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 4.119,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawBlocksParser.totalUndelimitBlocks_spec",
+        "PNPResearch.RawBlocksParser.fold_encode_length",
+        "PNPResearch.RawBlocksParser.isPolyTime_totalUndelimitBlocks"
+      ],
+      "log": "verification-np/PNPResearch.RawBlocksParser.log",
+      "log_sha256": "6470216f8efb8c8a3caa5d49e97116178efeb6924ed1cb89a17fd4fe541e4d0e",
+      "module": "PNPResearch.RawBlocksParser",
+      "olean_sha256": "b109a99999438386810b41b42371d6a1ef393babf0d6f11255ed5fc32d01a442",
+      "source": "RawBlocksParser.lean",
+      "source_sha256": "4769208d83e92495447afa3e55e5e49e7716b545fb65a8aa4e013d0274dfd151",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.RawSubsetSumDecoder.decodeNatList_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumDecoder.decodeSubsetInput_spec": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeNatList": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeSubsetInput": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 2.337,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.RawSubsetSumDecoder.decodeNatList_spec",
+        "PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeNatList",
+        "PNPResearch.RawSubsetSumDecoder.decodeSubsetInput_spec",
+        "PNPResearch.RawSubsetSumDecoder.isPolyTime_decodeSubsetInput"
+      ],
+      "log": "verification-np/PNPResearch.RawSubsetSumDecoder.log",
+      "log_sha256": "149b625f6fa4ecce063e6e2e084fb8d26dbb137bcc0444f379cf992206a64a4a",
+      "module": "PNPResearch.RawSubsetSumDecoder",
+      "olean_sha256": "4ae1cb0ef52b0fd6a1e91eb964eb729a755ef79e7c55b578dd1a54886af52825",
+      "source": "RawSubsetSumDecoder.lean",
+      "source_sha256": "632a29cff787dbee10c6ab20087a08f1b884459181f2ea94469e64da50b23f17",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {},
+      "duration_seconds": 2.314,
+      "exit_code": 0,
+      "expected_audits": [],
+      "log": "verification-np/PNPResearch.TypedSubsetSumVerifier.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "PNPResearch.TypedSubsetSumVerifier",
+      "olean_sha256": "1ddbce0b54b39bcfd2e428511b597426c83cce61fe5fe8b5d228db0963f8c4cd",
+      "source": "TypedSubsetSumVerifier.lean",
+      "source_sha256": "5de194f0813cefa42092d2398fe8a7feac3d14632b51a37f5847ee7c1143dbb6",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PolyTimeSqrtH4Proof.bitEncode_append": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_bool": [
+          "propext"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_cons": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_nat_eq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_nil": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_pair": [
+          "propext"
+        ],
+        "PolyTimeSqrtH4Proof.bitEncode_singleton": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.elem_bitEncode_le_list_bitEncode": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.encodeNat_length_le_of_lt_two_pow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_addNat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_append": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_bitsMSB": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_comp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_const": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_distribRight": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_dropFirst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_filter": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_flatMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_foldlCtx": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_fst": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_ite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_leNat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_listLength": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_listSum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_map": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_mulNat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_pairId": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_select": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_singleton": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.isPolyTime_snd": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PolyTimeSqrtH4Proof.list_length_le_bitEncode_length": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 1.519,
+      "exit_code": 0,
+      "expected_audits": [
+        "PolyTimeSqrtH4Proof.isPolyTime_comp",
+        "PolyTimeSqrtH4Proof.isPolyTime_pairId",
+        "PolyTimeSqrtH4Proof.isPolyTime_fst",
+        "PolyTimeSqrtH4Proof.isPolyTime_dropFirst",
+        "PolyTimeSqrtH4Proof.isPolyTime_pair",
+        "PolyTimeSqrtH4Proof.isPolyTime_snd",
+        "PolyTimeSqrtH4Proof.isPolyTime_const",
+        "PolyTimeSqrtH4Proof.isPolyTime_select",
+        "PolyTimeSqrtH4Proof.isPolyTime_ite",
+        "PolyTimeSqrtH4Proof.isPolyTime_singleton",
+        "PolyTimeSqrtH4Proof.isPolyTime_append",
+        "PolyTimeSqrtH4Proof.isPolyTime_foldlCtx",
+        "PolyTimeSqrtH4Proof.isPolyTime_flatMap",
+        "PolyTimeSqrtH4Proof.isPolyTime_map",
+        "PolyTimeSqrtH4Proof.isPolyTime_filter",
+        "PolyTimeSqrtH4Proof.isPolyTime_distribRight",
+        "PolyTimeSqrtH4Proof.bitEncode_pair",
+        "PolyTimeSqrtH4Proof.bitEncode_bool",
+        "PolyTimeSqrtH4Proof.bitEncode_nil",
+        "PolyTimeSqrtH4Proof.bitEncode_cons",
+        "PolyTimeSqrtH4Proof.bitEncode_singleton",
+        "PolyTimeSqrtH4Proof.bitEncode_append",
+        "PolyTimeSqrtH4Proof.list_length_le_bitEncode_length",
+        "PolyTimeSqrtH4Proof.elem_bitEncode_le_list_bitEncode",
+        "PolyTimeSqrtH4Proof.isPolyTime_addNat",
+        "PolyTimeSqrtH4Proof.isPolyTime_bitsMSB",
+        "PolyTimeSqrtH4Proof.isPolyTime_mulNat",
+        "PolyTimeSqrtH4Proof.isPolyTime_leNat",
+        "PolyTimeSqrtH4Proof.isPolyTime_listSum",
+        "PolyTimeSqrtH4Proof.isPolyTime_listLength",
+        "PolyTimeSqrtH4Proof.bitEncode_nat_eq",
+        "PolyTimeSqrtH4Proof.encodeNat_length_le_of_lt_two_pow"
+      ],
+      "log": "verification-np/PNPResearch.AuditPolyTimePrimitives.log",
+      "log_sha256": "7fa221b04bfc33f3a4546b0cd501593a02dff31d8b741bb856b2020604ebde9e",
+      "module": "PNPResearch.AuditPolyTimePrimitives",
+      "olean_sha256": "b83ed0fc82cac5c1bfd190b816d9724f862276f3c91d78512c32529574776a95",
+      "source": "AuditPolyTimePrimitives.lean",
+      "source_sha256": "97aa81273e94b16fcd18fd440edc19dcb2571150ac06a53e0e0ae7bb479a4360",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.TypedSubsetSumVerifier.bitEncode_drop_length_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskUncons": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskedSum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_natEq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_scanStep": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedCore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedVerifier": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.scan_fold": [
+          "propext"
+        ],
+        "PNPResearch.TypedSubsetSumVerifier.verifyMask_of_decoded": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 1.674,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskUncons",
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_scanStep",
+        "PNPResearch.TypedSubsetSumVerifier.scan_fold",
+        "PNPResearch.TypedSubsetSumVerifier.bitEncode_drop_length_le",
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_maskedSum",
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_natEq",
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedVerifier",
+        "PNPResearch.TypedSubsetSumVerifier.verifyMask_of_decoded",
+        "PNPResearch.TypedSubsetSumVerifier.isPolyTime_typedCore"
+      ],
+      "log": "verification-np/PNPResearch.AuditTypedSubsetSumVerifier.log",
+      "log_sha256": "7ab5acace4cfbc083d6c55f81eda59203ce9ee9ded794eff24f18cbd206b7ccb",
+      "module": "PNPResearch.AuditTypedSubsetSumVerifier",
+      "olean_sha256": "fbf66fc5da48ac43bf699a73bf12143ab78dbc72d1f83f98cdffae233374f7ed",
+      "source": "AuditTypedSubsetSumVerifier.lean",
+      "source_sha256": "66e634afb9e065f4806cbf9e46022d6aba736053dec8cbc2673fc95f623d9e26",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {
+        "PNPResearch.SubsetSumNP.isPolyTime_verifyMask": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumNP.rawVerify_eq_verifyMask": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PNPResearch.SubsetSumNP.subsetSum_mem_NP": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "duration_seconds": 2.068,
+      "exit_code": 0,
+      "expected_audits": [
+        "PNPResearch.SubsetSumNP.rawVerify_eq_verifyMask",
+        "PNPResearch.SubsetSumNP.isPolyTime_verifyMask",
+        "PNPResearch.SubsetSumNP.subsetSum_mem_NP"
+      ],
+      "log": "verification-np/PNPResearch.SubsetSumNP.log",
+      "log_sha256": "8ea2af1a34612f99d113e9931ddc7d5480a4fc52fffb1048cae21cc7b86bac1e",
+      "module": "PNPResearch.SubsetSumNP",
+      "olean_sha256": "66877d7e927583b168d688ac347c2b204f21fbf31bd255cb6ba5a6b9edec9af8",
+      "source": "SubsetSumNP.lean",
+      "source_sha256": "d14b3fa65dbbf1c031ffd5e079aac2e5cc3a67f57139b07e8bf4cd59204d999e",
+      "source_unchanged": true,
+      "status": "passed"
+    },
+    {
+      "audits": {},
+      "duration_seconds": 1.767,
+      "exit_code": 0,
+      "expected_audits": [],
+      "log": "verification-np/FinalTypeAudit.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "module": "FinalTypeAudit",
+      "olean_sha256": "bdf571b07fa559a96df3368727834e1aefa01eb93568a76c8ea630ef4ef4cffe",
+      "source": "<generated explicit final type audit>",
+      "source_sha256": "5e7467023e6bffb3246d372b90f167b5dc541cf7ac0b191b2aa586312cebfb2d",
+      "source_unchanged": true,
+      "status": "passed"
+    }
+  ],
+  "compiler_flags": [
+    "-j1",
+    "-DwarningAsError=true"
+  ],
+  "dependency_trust_boundary": "Existing pinned Lake package oleans and the Lean toolchain; both FC modules and every bundle module rebuilt fresh",
+  "expected_main_theorems": [
+    "PNPResearch.SubsetSumNP.isPolyTime_verifyMask",
+    "PNPResearch.SubsetSumNP.subsetSum_mem_NP"
+  ],
+  "explicit_final_type_checks": {
+    "PNPResearch.SubsetSumNP.isPolyTime_verifyMask": "ComplexityTheory.IsPolyTime PNPResearch.SubsetSumCertificates.verifyMask",
+    "PNPResearch.SubsetSumNP.subsetSum_mem_NP": "PNPResearch.SubsetSumCertificates.subsetSum \u2208 ComplexityTheory.NP"
+  },
+  "finished_utc": "2026-11-30T02:14:54.613108+00:00",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "fresh_build": true,
+  "lean_path": [
+    "<fresh-build>/lib/lean",
+    "<formal-conjectures>/.lake/packages/mathlib/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/plausible/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/LeanSearchClient/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/importGraph/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/proofwidgets/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/aesop/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/Qq/.lake/build/lib/lean",
+    "<formal-conjectures>/.lake/packages/batteries/.lake/build/lib/lean"
+  ],
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "main_theorem_axioms": {
+    "PNPResearch.SubsetSumNP.isPolyTime_verifyMask": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PNPResearch.SubsetSumNP.subsetSum_mem_NP": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "proves_p_versus_np": false,
+  "result_scope": "Polynomial-time verification and NP membership of the specified raw binary SUBSET-SUM language",
+  "reuses_development_private_cache": false,
+  "reuses_formal_conjectures_build_cache": false,
+  "schema_version": 1,
+  "source_sha256": {
+    "AuditPolyTimePrimitives.lean": "97aa81273e94b16fcd18fd440edc19dcb2571150ac06a53e0e0ae7bb479a4360",
+    "AuditTypedSubsetSumVerifier.lean": "66e634afb9e065f4806cbf9e46022d6aba736053dec8cbc2673fc95f623d9e26",
+    "PolyTimePrimitives.lean": "1e812257637cf364d24899a064ad95d5e0b167bab50645581ea30a3887390e6e",
+    "RawBlocksParser.lean": "4769208d83e92495447afa3e55e5e49e7716b545fb65a8aa4e013d0274dfd151",
+    "RawDelimiterParser.lean": "3072477de2b0a466dc54e3b590df72e75e176bfd785d659b72db31b6732a5a52",
+    "RawDelimiterSemantics.lean": "b41365cdda4a5e0903ea719cecdef6596ca94f0090be73b41b4e6ad5c87b2698",
+    "RawNatDecoder.lean": "685366f9d9eab844dc6077976f873b6d76442ae2180cae14bf190559724be607",
+    "RawSubsetSumBounds.lean": "175f1c591ebd5c2eb25fa423e8c95bd8ef7baf135f4bd70e760fdf6f097092ab",
+    "RawSubsetSumDecoder.lean": "632a29cff787dbee10c6ab20087a08f1b884459181f2ea94469e64da50b23f17",
+    "SubsetSumCertificates.lean": "85509857457be034a6289f1179a4bd57c79d424fe03532603ca5999614f1465e",
+    "SubsetSumNP.lean": "d14b3fa65dbbf1c031ffd5e079aac2e5cc3a67f57139b07e8bf4cd59204d999e",
+    "TypedSubsetSumVerifier.lean": "5de194f0813cefa42092d2398fe8a7feac3d14632b51a37f5847ee7c1143dbb6"
+  },
+  "started_utc": "2026-11-30T02:13:29.721007+00:00",
+  "status": "passed",
+  "upstream_modules_checked": 2,
+  "upstream_source_sha256": {
+    "FormalConjecturesForMathlib/Computability/BitstringEncoding.lean": "2f9fb7cb92e9b7a0fd4f16cec9f7b911d08ae28c155440b980546d10a13b8764",
+    "FormalConjecturesForMathlib/Computability/Complexity.lean": "aca88dff2908a54d4995ce5a7e65066fca64fb291d834b349c630903ae325bd5"
+  },
+  "verifier_sha256": "1342749ab27eb110659987155c49c63de36859052f2b896d8185eb9efe0ea384"
+}

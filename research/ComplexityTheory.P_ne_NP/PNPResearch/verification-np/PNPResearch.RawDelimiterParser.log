@@ -1,0 +1,4 @@
+'PNPResearch.RawDelimiterParser.isPolyTime_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawDelimiterParser.isPolyTime_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawDelimiterParser.isPolyTime_totalUndelimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PNPResearch.RawDelimiterParser.isPolyTime_undelimit' depends on axioms: [propext, Classical.choice, Quot.sound]
